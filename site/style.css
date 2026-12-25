@@ -79,3 +79,22 @@ nav{gap:5px 20px;padding:12px 0}nav a{min-height:44px}
 .pathways a{margin:0}.tag,.story .tag{font-size:12px}
 footer{margin-top:32px}.onward{font-size:15px}
 }
+.ink,.protocol,.interview{margin:34px 0}
+#inkTool:not([hidden]){display:flex;flex-wrap:wrap;align-items:center;gap:18px;padding:clamp(14px,3vw,24px);background:#0c3038;color:white;border-radius:14px;font:16px/1.5 system-ui}
+.inkCanvas{flex:1.6 1 290px;min-width:0}
+#disk{display:block;width:100%}
+.inkSettings{display:grid;flex:1 1 210px;min-width:0;grid-template-columns:minmax(0,1fr);gap:4px}
+.inkSettings small{color:#ffc36c}
+.inkSettings label{margin-top:6px;font-size:14px}
+.inkSettings select,.inkSettings button{font:500 16px/1.3 system-ui;letter-spacing:0;text-transform:none;min-height:44px;padding:7px;border-radius:6px;background:#faf9f4;color:#0c3038;border:1px solid #a6dfce;cursor:pointer}
+.inkSettings button{background:#ffc36c;border-color:#ffc36c;margin-top:10px}
+.inkSettings button:last-child{background:transparent;color:white;margin-top:5px}
+.inkSettings :focus-visible{outline:3px solid white;outline-offset:2px}
+#inkResult{flex:1 0 100%;margin:0;border-top:1px solid #548382;padding-top:14px}
+.ink summary,.protocol summary{color:var(--green);font:600 16px/1.5 system-ui;cursor:pointer;padding:14px 0}
+.ink details,.protocol{font-size:18px;border-bottom:1px solid #bbc9c2}
+.protocol{border-top:1px solid #bbc9c2}
+.interview{background:#e7efe8;padding:clamp(20px,4vw,38px);border-radius:12px}
+.interview h2{font-size:clamp(26px,4vw,32px);line-height:1.2;margin:16px 0}
+.interview blockquote{margin:22px 0;padding-left:18px;border-left:3px solid var(--green)}
+.interview .by{margin-bottom:0}
