@@ -1,0 +1,55 @@
+name: Journal
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  verify:
+    if: >-
+      github.repository == 'ai-discovery-lab/ai-discovery-lab.github.io' &&
+      github.ref == 'refs/heads/main' &&
+      github.event_name == 'push' &&
+      github.actor == 'ai-discovery-lab-publisher[bot]' &&
+      github.triggering_actor == 'ai-discovery-lab-publisher[bot]' &&
+      github.run_attempt == 1
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Check release inventory
+        run: |
+          test -s site/index.html
+          test -s site/about.html
+          test -z "$(find site ! -type f ! -type d)"
+          find site -type f | LC_ALL=C sort | xargs sha256sum > actual
+          diff -u manifest actual
+          if grep -riE 'PRIVATE PREVIEW|DRAFT ONLY' site; then exit 1; fi
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+  deploy:
+    needs: verify
+    if: >-
+      github.repository == 'ai-discovery-lab/ai-discovery-lab.github.io' &&
+      github.ref == 'refs/heads/main' &&
+      github.event_name == 'push' &&
+      github.actor == 'ai-discovery-lab-publisher[bot]' &&
+      github.triggering_actor == 'ai-discovery-lab-publisher[bot]' &&
+      github.run_attempt == 1
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.release.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: release
