@@ -105,6 +105,8 @@ nav a:not(:first-child){width:fit-content;font-size:clamp(13px,3.8vw,15px)}
 .interview .by{margin-bottom:0}
 
 footer div{flex-wrap:wrap;gap:12px 24px}footer span a{display:inline-block;padding:8px 4px}
+.social-links{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 28px;margin:28px auto 0;text-align:center;color:var(--green);font-size:16px}
+.social-links a{padding:10px 0;max-width:100%}
 
 .scroll-story{margin:2em auto}
 .scroll-story svg{display:block;width:100%;height:auto}
