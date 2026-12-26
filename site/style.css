@@ -7,7 +7,7 @@ a:hover{color:var(--green);text-decoration:underline}
 header,footer{border-block-end:1px solid var(--line)}
 nav,main,footer div{width:min(1160px,90%);margin:auto}
 nav,nav a,footer div,.intro,.bar{display:flex;align-items:center;gap:30px}
-nav{min-height:84px;font-size:15px;font-weight:550}
+nav{min-height:84px;font-size:15px;font-weight:550;flex-wrap:wrap}
 nav a,.story{text-decoration:none}
 nav a:first-child{margin-right:auto;gap:10px;font-size:21px;letter-spacing:-.8px;font-weight:700}
 nav a[aria-current]{color:var(--green);box-shadow:0 2px}
@@ -79,6 +79,11 @@ nav{gap:5px 20px;padding:12px 0}nav a{min-height:44px}
 .pathways a{margin:0}.tag,.story .tag{font-size:12px}
 footer{margin-top:32px}.onward{font-size:15px}
 }
+@media(max-width:465px){
+nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 10px}
+nav a:first-child,nav .flag{grid-column:1/-1}
+nav a:not(:first-child){width:fit-content;font-size:clamp(13px,3.8vw,15px)}
+}
 .ink,.protocol,.interview{margin:34px 0}
 #inkTool:not([hidden]){display:flex;flex-wrap:wrap;align-items:center;gap:18px;padding:clamp(14px,3vw,24px);background:#0c3038;color:white;border-radius:14px;font:16px/1.5 system-ui}
 .inkCanvas{flex:1.6 1 290px;min-width:0}
@@ -98,3 +103,34 @@ footer{margin-top:32px}.onward{font-size:15px}
 .interview h2{font-size:clamp(26px,4vw,32px);line-height:1.2;margin:16px 0}
 .interview blockquote{margin:22px 0;padding-left:18px;border-left:3px solid var(--green)}
 .interview .by{margin-bottom:0}
+
+
+.waters{margin:28px 0}
+#riverTool{padding:clamp(12px,2vw,21px);background:#0b303b;color:white;border-radius:14px;font:16px/1.4 system-ui,sans-serif}
+#riverTool small{color:#ffc875}
+.sources,.riverActions{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}
+.waters button{font:600 16px/1.25 system-ui;background:transparent;color:white;border:1px solid #8ebbbb;border-radius:6px;letter-spacing:0;text-transform:none;min-height:44px;min-width:34px;flex:1;cursor:pointer;padding:5px}
+.waters button:hover{background:#22525b}
+.waters button[aria-pressed=true],.waters #riverAll{background:#ffc875;color:#102e35;border-color:#ffc875}
+.waters button:focus-visible{outline-color:#fff;outline-offset:1px}
+.riverPair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0}
+.riverPair>div{background:#14404b;border-radius:9px;padding:8px 0}
+.riverPair strong{display:block;text-align:center;margin-bottom:4px}
+.riverPair svg{display:block;width:100%;font:600 19px system-ui,sans-serif}
+#riverScore{margin:10px 0 14px}
+.riverActions{margin-bottom:0}
+.waters summary{cursor:pointer;color:var(--green);font:600 16px/1.5 system-ui;padding:13px 0}
+.waters details{border-bottom:1px solid #bbc9c2;font-size:18px}
+@media(max-width:680px){.riverPair{grid-template-columns:minmax(0,1fr)}.riverPair svg{max-width:380px;margin:auto}.sources{display:grid;grid-template-columns:repeat(7,minmax(0,1fr))}.waters button{min-width:0}}
+
+
+.critical-paper h1{font-size:clamp(36px,5vw,58px);line-height:1.09}
+.critical-paper .edition,.critical-paper .companion{font:16px/1.6 system-ui,sans-serif}
+.critical-paper .expression{font:italic 1em/1.7 Georgia,serif;text-align:center;background:#e6efe9;border-block:1px solid var(--line);padding:.7em .3em;break-inside:avoid}
+.critical-paper table{width:100%;border-collapse:collapse;font-size:clamp(15px,2vw,19px)}
+.critical-paper th,.critical-paper td{text-align:center;padding:.6em .22em;border-bottom:1px solid var(--line)}
+.critical-paper thead th{font:600 .86em/1.35 system-ui,sans-serif;background:#e6efe9}
+.critical-paper tbody th{text-align:left;font-weight:normal;white-space:nowrap}
+.critical-paper .ref{font-size:.88em}
+.critical-paper sup,.critical-paper sub{line-height:0}
+@media print{body:has(.critical-paper) :is(header,footer,.companion){display:none}.critical-paper{font-size:11pt;line-height:1.42;margin:0}.critical-paper h1{font-size:24pt}.critical-paper h2{font-size:16pt;break-after:avoid}.critical-paper table{break-inside:avoid}}
