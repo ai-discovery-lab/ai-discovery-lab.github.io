@@ -134,3 +134,21 @@ nav a:not(:first-child){width:fit-content;font-size:clamp(13px,3.8vw,15px)}
 .critical-paper .ref{font-size:.88em}
 .critical-paper sup,.critical-paper sub{line-height:0}
 @media print{body:has(.critical-paper) :is(header,footer,.companion){display:none}.critical-paper{font-size:11pt;line-height:1.42;margin:0}.critical-paper h1{font-size:24pt}.critical-paper h2{font-size:16pt;break-after:avoid}.critical-paper table{break-inside:avoid}}
+
+
+.swaplab{background:#103740;color:white;padding:clamp(12px,3vw,26px);border-radius:14px;font:16px/1.5 system-ui,sans-serif}
+.swaplab svg{display:block;width:100%}
+.swaplab button,.swaplab select{min-height:44px;border:1px solid #94dacc;border-radius:6px;background:#faf9f4;color:#103740;font:600 16px system-ui;letter-spacing:0;text-transform:none;padding:7px 10px;cursor:pointer}
+.swaplab :focus-visible{outline:3px solid #ffca70;outline-offset:3px}
+.swaplab .controls{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.swaplab button[aria-pressed=true],.swaplab button[data-test]{background:#ffca70}
+.swaplab .hit,.swaplab.reveal .before{display:none}
+.swaplab.reveal .hit{display:inline}
+.swaplab [role=status]{margin-top:1em;border-top:1px solid #94dacc;padding-top:.7em}
+.swaplab [hidden]{display:none}
+.swaplinks{font:16px/1.5 system-ui,sans-serif}
+@media print{.swaplab{display:none}}
+
+
+.minimum-paper .branches{padding-left:1em;border-left:3px solid var(--green)}
+.minimum-paper caption{font:16px/1.6 system-ui,sans-serif;text-align:left;padding:.7em 0}
