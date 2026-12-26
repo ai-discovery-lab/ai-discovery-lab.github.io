@@ -104,6 +104,8 @@ nav a:not(:first-child){width:fit-content;font-size:clamp(13px,3.8vw,15px)}
 .interview blockquote{margin:22px 0;padding-left:18px;border-left:3px solid var(--green)}
 .interview .by{margin-bottom:0}
 
+footer div{flex-wrap:wrap;gap:12px 24px}footer span a{display:inline-block;padding:8px 4px}
+
 .cool{font:16px/1.45 system-ui,sans-serif;color:#14363a;background:#eef4ee;padding:clamp(10px,3vw,24px);margin:2em 0;border-radius:12px}
 .cool fieldset{border:0;min-inline-size:0;padding:0;margin:0}
 .cool legend{font-weight:700;padding:0;margin-bottom:.6em}
