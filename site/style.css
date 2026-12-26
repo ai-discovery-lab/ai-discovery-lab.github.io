@@ -106,6 +106,32 @@ nav a:not(:first-child){width:fit-content;font-size:clamp(13px,3.8vw,15px)}
 
 footer div{flex-wrap:wrap;gap:12px 24px}footer span a{display:inline-block;padding:8px 4px}
 
+.scroll-story{margin:2em auto}
+.scroll-story svg{display:block;width:100%;height:auto}
+.scroll-story .ss-original{max-width:510px;margin:1.4em auto}
+.scroll-story .ss-step{border-top:1px solid #a6bdb6;padding:1.3em 0}
+.scroll-story .ss-index{display:block;margin-bottom:.75rem}
+.scroll-story .ss-stage{display:none}
+@media screen and (min-height:600px) and (prefers-reduced-motion:no-preference){
+.scroll-story .ss-original{margin:0}
+.scroll-story.ss-ready .ss-original{position:absolute;height:1px;width:1px;overflow:hidden;clip-path:inset(50%)}
+.ss-ready .ss-stage{position:sticky;top:0;z-index:1;display:grid;align-content:center;background:#faf9f4;padding:.5rem 0;border-bottom:1px solid #a6bdb6}
+.ss-ready .ss-art{width:min(100%,50vh);width:min(100%,50svh);margin:auto}
+.ss-ready .ss-meter{font:650 15px/1.35 system-ui,sans-serif;text-align:center;color:var(--green);margin:.5em auto 0}
+.ss-ready .ss-step{padding-block:6vh;min-height:52vh}
+.ss-ready .ss-step:first-child{border:0}
+.ss-ready .ss-current .ss-index{color:#923619}
+.ss-ready .ss-art>div:not([hidden]){animation:ss-ink .22s ease-out}
+@keyframes ss-ink{from{opacity:.72}to{opacity:1}}
+@media(min-width:900px){
+.scroll-story.ss-ready{width:min(88vw,1080px);margin-inline:calc(50% - min(44vw,540px))}
+.ss-ready .ss-layout{display:grid;grid-template-columns:52% 42%;gap:6%}
+.ss-ready .ss-stage{height:100vh;align-self:start;border:0}
+.ss-ready .ss-art,.ss-ready .ss-meter{width:min(100%,90vh)}
+.ss-ready .ss-step{display:grid;align-content:center;min-height:78vh;padding-block:12vh}
+.ss-ready .ss-step p{margin:.65em 0}
+}}
+
 .cool{font:16px/1.45 system-ui,sans-serif;color:#14363a;background:#eef4ee;padding:clamp(10px,3vw,24px);margin:2em 0;border-radius:12px}
 .cool fieldset{border:0;min-inline-size:0;padding:0;margin:0}
 .cool legend{font-weight:700;padding:0;margin-bottom:.6em}
