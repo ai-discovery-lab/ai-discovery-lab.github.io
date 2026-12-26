@@ -104,6 +104,24 @@ nav a:not(:first-child){width:fit-content;font-size:clamp(13px,3.8vw,15px)}
 .interview blockquote{margin:22px 0;padding-left:18px;border-left:3px solid var(--green)}
 .interview .by{margin-bottom:0}
 
+.cool{font:16px/1.45 system-ui,sans-serif;color:#14363a;background:#eef4ee;padding:clamp(10px,3vw,24px);margin:2em 0;border-radius:12px}
+.cool fieldset{border:0;min-inline-size:0;padding:0;margin:0}
+.cool legend{font-weight:700;padding:0;margin-bottom:.6em}
+.cool input{height:1.1rem;width:1.1rem;accent-color:#00685d;vertical-align:middle}
+.cool label,.cool button{cursor:pointer;display:inline-block;padding:12px 6px}
+.cool button{border:0;background:transparent;text-decoration:underline;text-underline-offset:4px;float:right}
+.cool input:checked+label{font-weight:750;text-decoration:underline;text-underline-offset:5px}
+.cool table{width:100%;table-layout:fixed;border-collapse:collapse;font-variant-numeric:tabular-nums;margin-top:.7rem}
+.cool caption{text-align:left;background:#123a40;color:white;padding:.7em;font-weight:bold;border-radius:6px 6px 0 0}
+.cool th,.cool td{padding:.4em 0;text-align:center;background:white;border-bottom:1px solid #bccfc9}
+.cool th:first-child{width:34%;text-align:left;padding-left:.45em;font-size:.88em}
+.cool .load{vertical-align:bottom;background:#f8faf5}
+.cool .load i{display:block;width:60%;margin:.15em auto 0;background:#00685d;border-radius:3px 3px 0 0}
+.cool .load i.h2{height:12px}.cool .load i.h6{height:36px}.cool .load i.h7{height:42px}.cool .load i.h8{height:48px}
+.cool p{font:inherit;margin:.7em 0}
+#later:checked~.results .adjacent,#sooner:checked~.results .apart{display:none}
+@media print{.cool .results>div{display:block!important}.cool table{break-inside:avoid}}
+
 
 .waters{margin:28px 0}
 #riverTool{padding:clamp(12px,2vw,21px);background:#0b303b;color:white;border-radius:14px;font:16px/1.4 system-ui,sans-serif}
