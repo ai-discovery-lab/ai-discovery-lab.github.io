@@ -150,6 +150,27 @@ footer div{flex-wrap:wrap;gap:12px 24px}footer span a{display:inline-block;paddi
 #later:checked~.results .adjacent,#sooner:checked~.results .apart{display:none}
 @media print{.cool .results>div{display:block!important}.cool table{break-inside:avoid}}
 
+.invites{padding:clamp(13px,4vw,30px);background:#eaf1ea;color:#14363a;border-radius:12px;font:1rem/1.5 system-ui,sans-serif;margin-block:2rem}
+.invites fieldset{margin:0;padding:0;border:none;min-inline-size:0}
+.invites legend{font:700 1.25rem/1.35 Georgia,serif;padding:0}
+.invites p{margin:.65em 0;font:inherit}
+.invites input{width:1.15rem;height:1.15rem;vertical-align:middle;accent-color:#00685d;margin:0 .3rem 0 0}
+.invites label,.invites button{display:inline-block;cursor:pointer;min-height:44px;padding:10px 6px}
+.invites label{margin-right:.6rem}
+.invites input:checked+label{font-weight:bold;text-decoration:underline;text-underline-offset:4px}
+.invites button{border:0;background:transparent;text-decoration:underline;text-underline-offset:4px}
+.invites .guest{padding:.85rem;margin-top:.5rem;background:#fff;border-radius:6px;border-left:5px solid #758e87}
+.invites .guest strong{font:600 1.22rem/1.4 Georgia,serif;display:block}
+.invites .decision{display:block;margin-top:.45rem;font-weight:650;color:#006055}
+.invites .decision::before{content:"";display:inline-block;vertical-align:middle;width:1.35rem;height:.88rem;margin-right:.55rem;border:1px solid #006055;background:linear-gradient(35deg, transparent 48%,#006055 49% 53%,transparent 54%) left top/50% 75% no-repeat,linear-gradient(-35deg, transparent 48%,#006055 49% 53%,transparent 54%) right top/50% 75% no-repeat,#ffe5ad}
+.invites .absent .decision{color:#654533}
+.invites .absent .decision::before{background:none;border:1px dashed currentColor}
+.invites .outcome{background:#134a4b;color:white;padding:.9rem;margin:.65rem 0;border-radius:6px}
+.invites .outcome b{display:block;font-size:1.25rem}
+.invites .choice65,.invites .choice75,.invites input:checked~.lists .waiting{display:none}
+#age65:checked~.lists .choice65,#age75:checked~.lists .choice75{display:block}
+@media print{.invites .lists .choice65,.invites .lists .choice75{display:block}.invites .waiting{display:none}}
+
 
 .waters{margin:28px 0}
 #riverTool{padding:clamp(12px,2vw,21px);background:#0b303b;color:white;border-radius:14px;font:16px/1.4 system-ui,sans-serif}
