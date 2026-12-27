@@ -152,6 +152,27 @@ footer div{flex-wrap:wrap;gap:12px 24px}footer span a{display:inline-block;paddi
 #later:checked~.results .adjacent,#sooner:checked~.results .apart{display:none}
 @media print{.cool .results>div{display:block!important}.cool table{break-inside:avoid}}
 
+.bloom{padding:clamp(12px,3vw,26px);color:#113c49;background:#f8f3ec;border:1px solid #d9cbbd;border-radius:12px;margin:2em 0;font:1rem/1.5 system-ui,sans-serif}
+.bloom h3{margin:0 0 .5em;color:inherit}
+.bloom .days{display:grid;grid-template-columns:repeat(17,minmax(0,1fr));row-gap:6px;margin:18px 0}
+.bloom .days span{font-size:.87rem;text-align:center;padding:.3em 0}
+.bloom .days .month{font-weight:700;border-bottom:1px solid #8c8c84}
+.bloom .days .opened{background:#113c49;color:white}
+.bloom .days .guess{background:#923f59;color:white}
+.bloom .days .actual{background:#ffce78;color:#1a3040;box-shadow:inset 0 0 0 2px #1a3040;font-weight:bold}
+.bloom .key{display:flex;justify-content:space-between;gap:.6em;flex-wrap:wrap}
+.bloom .key strong{display:block}
+.bloom .key div{border-top:4px solid #923f59;padding-top:.25em}
+.bloom .key div:first-child{border-color:#113c49}
+.bloom details{margin:1.2em 0 0;background:#fff;padding:.75em;border:1px solid #d9cbbd}
+.bloom summary{color:#113c49;cursor:pointer;font-weight:bold;line-height:1.5}
+.bloom summary:focus-visible{outline:3px solid #923f59;outline-offset:3px}
+.bloom .answer p{font:inherit;color:inherit;margin:1em 0 0}
+@media(max-width:480px){.bloom .days{grid-template-columns:repeat(9,minmax(0,1fr))}
+.bloom .days .month:first-child{grid-row:1}
+.bloom .days .month:nth-child(2){grid-row:3;grid-column:1/-1!important}
+.bloom .days span{font-size:.82rem}.bloom .key{display:grid;grid-template-columns:1fr}.bloom .key strong{display:inline}.bloom .key div{border:0}}
+
 .rugby{background:#eef2e8;color:#133839;border-radius:14px;padding:clamp(12px,4vw,32px);margin:2em 0;font:1rem/1.5 system-ui,sans-serif}
 .rugby fieldset{border:0;padding:0;margin:0;min-inline-size:0}
 .rugby legend{font:700 1.35rem/1.3 Georgia,serif;padding:0}
