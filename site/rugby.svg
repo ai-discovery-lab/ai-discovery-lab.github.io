@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 500">
+<rect width="820" height="500" fill="#116558"/><rect x="0" width="82" height="500" fill="#07584e"/><rect x="164" width="82" height="500" fill="#07584e"/><rect x="328" width="82" height="500" fill="#07584e"/><rect x="492" width="82" height="500" fill="#07584e"/><rect x="656" width="82" height="500" fill="#07584e"/>
+<g stroke="#e4efd6" stroke-width="5" fill="none" opacity=".62">
+<path d="M0 40H820M0 460H820M410 0V500"/><path d="M178 0V500M642 0V500" stroke-dasharray="28 21"/></g>
+<path fill="#e8a14c" d="M179 91H641V284H179Z"/>
+<rect x="189" y="82" width="442" height="192" rx="4" fill="#0d3036"/>
+<g font-family="Georgia,serif" font-weight="bold" font-size="142" fill="#fff2d5" text-anchor="middle"><text x="298" y="225">22</text><text x="522" y="225">22</text></g>
+<path stroke="#d1b177" stroke-width="3" d="M410 104V250"/>
+<ellipse cx="431" cy="436" rx="132" ry="17" fill="#073b39"/>
+<g transform="translate(410 357) rotate(-19)">
+<ellipse rx="129" ry="66" fill="#fff0d0"/><path d="M-89 -48Q-50 0 -89 48 M89 -48Q50 0 89 48" stroke="#ac462b" stroke-width="20" fill="none"/>
+<path d="M-46 -15H46 M-30 -26V-4 M-10 -26V-4 M10 -26V-4 M30 -26V-4" stroke="#153e3b" stroke-width="6" stroke-linecap="round"/></g></svg>
