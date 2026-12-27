@@ -152,6 +152,20 @@ footer div{flex-wrap:wrap;gap:12px 24px}footer span a{display:inline-block;paddi
 #later:checked~.results .adjacent,#sooner:checked~.results .apart{display:none}
 @media print{.cool .results>div{display:block!important}.cool table{break-inside:avoid}}
 
+.wire{min-width:0;max-width:35rem;margin:2rem auto;border:0;border-radius:14px;background:#e3efea;color:#123738;padding:1rem;font:1rem/1.5 system-ui,sans-serif}
+.wire legend{padding:.4em .7em;background:#104347;color:white;border-radius:8px;font-weight:700}
+.wire p{font:inherit;margin:.3rem 0 .6rem}
+.wire input{position:absolute;opacity:0;width:1px;height:1px}
+.wire label{display:inline-flex;align-items:center;min-height:46px;padding:0 .7rem;border:1px solid #104347;border-radius:7px;background:white;cursor:pointer;margin:3px 0}
+.wire input:checked+label{background:#104347;color:white;font-weight:bold;text-decoration:underline;text-underline-offset:.22em}
+.wire input:focus-visible+label{outline:3px solid #a1351e;outline-offset:2px}
+.wire .wire-results{max-width:26rem;margin:1rem auto}
+.wire svg{display:block;width:100%;height:auto;margin-bottom:.7rem}
+.wire strong{display:block;font-size:1.2rem}
+.wire small{font-size:.92rem;display:block}
+#wire-diagonal:checked~.wire-results .straight,#wire-straight:checked~.wire-results .diagonal{display:none}
+@media(max-width:530px){.wire label{display:flex;justify-content:center;margin:.5rem 0}}
+
 .archive{padding:clamp(14px,4vw,28px);margin:28px 0;border-radius:14px;background:#e4eee7;color:#153c43;font:16px/1.45 system-ui;font-variant-numeric:tabular-nums}
 .archive .choices{display:flex;gap:12px;align-items:end;flex-wrap:wrap;margin:8px 0 24px}
 .archive label{flex:1;min-width:90px;font-weight:600}
