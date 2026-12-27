@@ -8,7 +8,10 @@
     const worst = Math.max(...gaps);
     album.querySelectorAll('.gap').forEach((el,i) => {
       el.querySelector('.wait').textContent = gaps[i];
-      el.querySelector('meter').value = gaps[i];
+      const extra = Math.max(0,gaps[i]-12);
+      el.querySelector('.fill').style.width = (5*gaps[i])+'%';
+      el.querySelector('.excess').style.width = (5*extra)+'%';
+      el.querySelector('.over').textContent = extra ? extra+' year'+(extra===1?'':'s')+' over' : '';
     });
     album.querySelector('#worst').textContent = worst;
     album.querySelector('#goal').textContent = worst<=12 ? 'Every wait fits within 12 years.' : 'Over the 12-year limit.';
