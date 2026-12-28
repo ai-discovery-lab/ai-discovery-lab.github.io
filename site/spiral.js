@@ -2,7 +2,11 @@
 function wireSpiral(root){
  const get=id=>root.getElementById(id);
  const disk=get('disk'), result=get('inkResult'), reveal=get('reveal');
- let visible=false;
+ const puzzle=get('exception'), stage=get('inkStage');
+ let visible=false,step=0;
+ function frame(){
+  stage.scrollIntoView({block:'center',behavior:'instant'});
+ }
  function draw(){
   const n=Number(get('dotCount').value), offset=Number(get('offset').value);
   const t={'golden':(3-Math.sqrt(5))/2,'55/144':55/144,'89/233':89/233}[get('turn').value];
@@ -28,16 +32,22 @@ function wireSpiral(root){
    }
   }
   disk.innerHTML=image;
-  const note=visible?'Drops '+(a+1)+' and '+(b+1)+' meet first. Their centers are '+distance.toFixed(8)+' disk radii apart.':'Where would you look first? Pick a spot in your mind, then reveal the pair.';
+  let note=visible?'Drops '+(a+1)+' and '+(b+1)+' meet first. Their centers are '+distance.toFixed(8)+' disk radii apart.':'Where would you look first? Pick a spot in your mind, then reveal the pair.';
+  if(step===1)note='180 dots. Drops 1 and 4 meet first near the middle. Now try 512.';
+  if(step===2)note='512 dots. Drops 457 and 512 meet first near the rim. At 180 dots it was 1 and 4 near the middle.';
+  puzzle.textContent=step===1?'Now show 512 dots':step===2?'Start again at 180 dots':'Try the 512-dot puzzle';
   disk.setAttribute('aria-label',n+' dots. '+note);
   result.textContent=note;
   reveal.textContent=visible?'Hide closest pair':'Reveal closest pair';
   reveal.setAttribute('aria-pressed',String(visible));
  }
- for(const id of ['turn','offset','dotCount'])get(id).onchange=draw;
- reveal.onclick=()=>{visible=!visible;draw()};
+ for(const id of ['turn','offset','dotCount'])get(id).onchange=()=>{step=0;draw()};
+ reveal.onclick=()=>{step=0;visible=!visible;draw();frame()};
  get('exception').onclick=()=>{
-  get('turn').value='55/144';get('offset').value='1';get('dotCount').value='512';visible=true;draw();
+  step=step===1?2:1;
+  get('turn').value='55/144';get('offset').value='1';
+  get('dotCount').value=step===1?'180':'512';
+  visible=true;draw();frame();
  };
  draw();get('inkTool').hidden=false;
 }
