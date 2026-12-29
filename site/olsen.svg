@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 500">
+    <rect width="820" height="500" fill="#143945"/>
+    <path fill="#f9e4b8" d="M68 20h646v455H68z"/>
+    <path stroke="#8f472b" fill="none" d="M82 35h618v425H82zM91 44h600v407H91zM390 139v276M105 116h570" stroke-width="3"/>
+    <text x="390" y="95" font-family="Georgia,serif" text-anchor="middle" font-size="42" letter-spacing="7" fill="#563428">1808</text><path d="M107 157h84m18 0H348" stroke="#534735" stroke-width="6" opacity=".65"/><path d="M107 193h121m18 0H348" stroke="#534735" stroke-width="6" opacity=".65"/><path d="M107 229h84m18 0H348" stroke="#534735" stroke-width="6" opacity=".65"/><path d="M107 265h121m18 0H348" stroke="#534735" stroke-width="6" opacity=".65"/><path d="M107 301h84m18 0H348" stroke="#534735" stroke-width="6" opacity=".65"/><path d="M107 337h121m18 0H348" stroke="#534735" stroke-width="6" opacity=".65"/><path d="M432 157h84m18 0H673" stroke="#534735" stroke-width="6" opacity=".65"/><path d="M432 193h121m18 0H673" stroke="#534735" stroke-width="6" opacity=".65"/><path d="M432 265h121m18 0H673" stroke="#534735" stroke-width="6" opacity=".65"/><path d="M432 301h84m18 0H673" stroke="#534735" stroke-width="6" opacity=".65"/><path d="M432 337h121m18 0H673" stroke="#534735" stroke-width="6" opacity=".65"/><path d="M432 373h84m18 0H673" stroke="#534735" stroke-width="6" opacity=".65"/>
+    <g fill="#302216" font-family="Georgia,serif" font-size="33">
+    <text x="442" y="239">Hr. Olsen</text>
+    <text x="159" y="384">Jfr. Olsen</text></g>
+    <path d="M0 393h405v107H0" fill="#a74129"/><path d="M0 403h395v97" stroke="#f9ca91" stroke-width="3" fill="none"/>
+    <path d="M49 445h280m-23-15 23 15-23 15" fill="none" stroke="#f9ca91" stroke-width="4"/>
+    </svg>

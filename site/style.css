@@ -155,6 +155,25 @@ footer div{flex-wrap:wrap;gap:12px 24px}footer span a{display:inline-block;paddi
 #later:checked~.results .adjacent,#sooner:checked~.results .apart{display:none}
 @media print{.cool .results>div{display:block!important}.cool table{break-inside:avoid}}
 
+.olsen{margin:2em 0;color:#24241e;background:#fbf3df;border-block:2px solid #663d28;padding:.8em clamp(.45em,3vw,1.45em);overflow-wrap:anywhere}
+.olsen h2{margin-top:.4em}
+.olsen blockquote{padding:0 0 0 .75em;margin:1em 0;border-left:3px solid #893821;color:#302216;font:1em/1.6 Georgia,serif}
+.olsen .strip{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:.4rem}
+.olsen input{accent-color:#79331c;width:1.45rem;height:1.45rem;margin:0}
+.olsen input:focus-visible,.olsen summary:focus-visible{outline:3px solid #064965;outline-offset:3px}
+.olsen label,.olsen summary{cursor:pointer;color:#143945;font-weight:bold;padding:.65rem 0}
+.olsen .cast{grid-column:1/-1;grid-row:1;display:grid;grid-template-columns:1fr .24fr 1.16fr 1.22fr;align-items:center;text-align:center;position:relative;background:#f0dbaf;font:clamp(.95rem,3.6vw,1.45rem)/1.15 Georgia,serif}
+.olsen .cast span{padding:.85em 0}
+.olsen .cast .brace{grid-row:1/3;grid-column:2;font-size:2.4em;padding:0}
+.olsen .cast .kin{grid-row:1/3;grid-column:3;padding:0}
+.olsen #olsen-result{grid-column:1/-1;grid-row:2;font-size:1rem;line-height:1.4;color:#193f45}
+.olsen input:checked~.cast:after{content:"";position:absolute;inset:50% 0 0;background:#923a23;border-top:4px double #fff5d8;box-shadow:0 -2px #572110}
+.olsen .after,.olsen input:checked~#olsen-result .before{display:none}
+.olsen input:checked~#olsen-result .after{display:block;font-weight:bold}
+.olsen details{padding:.3em 0;border-top:1px solid #7c6d4a}
+@media(forced-colors:active){.olsen input:checked~.cast:after{background:Canvas;border-top:4px solid CanvasText}}
+@media print{.olsen input,.olsen label,.olsen input:checked~.cast:after{display:none}}
+
 .wire{min-width:0;max-width:35rem;margin:2rem auto;border:0;border-radius:14px;background:#e3efea;color:#123738;padding:1rem;font:1rem/1.5 system-ui,sans-serif}
 .wire legend{padding:.4em .7em;background:#104347;color:white;border-radius:8px;font-weight:700}
 .wire p{font:inherit;margin:.3rem 0 .6rem}
